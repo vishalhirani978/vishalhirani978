@@ -1,10 +1,14 @@
-# Vishal Hirani
+<div align="center">
 
-**AI student building ML and LLM applications for local problems.**
+<img src="assets/banner.svg" alt="Vishal Hirani, AI student and ML/LLM builder" width="100%"/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://hirani-labs.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/vishal-hirani-9a4093331)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishalhirani2007@gmail.com)
+
+</div>
 
 I study Artificial Intelligence at QUEST, Nawabshah, and completed an AI/ML internship at Pakistan Television Corporation (PTV), Karachi. I'm open to internships, collaborations and hackathon teams.
-
-[Portfolio](https://hirani-labs.vercel.app) · [LinkedIn](https://linkedin.com/in/vishal-hirani-9a4093331) · [Email](mailto:vishalhirani2007@gmail.com)
 
 ---
 
@@ -41,9 +45,13 @@ Upload past exam papers and see topic trends extracted with AI.
 
 ## Tech stack
 
-**Languages:** Python, TypeScript, JavaScript, Java, C, HTML, CSS
-**AI / ML:** PyTorch, TensorFlow, LangChain, RAG
-**Web and tools:** FastAPI, React, Next.js, Node.js, Docker, Git, Vercel, Figma
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,c,pytorch,tensorflow,fastapi,react,nextjs,nodejs,docker,git,vercel,figma&perline=8" alt="Python, TypeScript, JavaScript, Java, C, PyTorch, TensorFlow, FastAPI, React, Next.js, Node.js, Docker, Git, Vercel, Figma"/>
+
+**Also:** LangChain · RAG
+
+</div>
 
 ## Currently learning
 
